@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:YASHVANTH B** | | **Reg. No.:26012368** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:03/12/2026** | | **Batch / Section:B.E.CSE** | |
 
 ---
 
@@ -24,8 +24,8 @@ The Linear Variable Differential Transformer (LVDT) is a mutual-inductance type 
 
 The primary coil is uniformly wound over a certain length of the transducer, and two identical secondary coils are wound symmetrically on either side of the primary. A soft-iron core (armature) is free to move inside the coils in either direction from the null (centre) position.
 
-When the primary is excited by an AC supply, EMFs are induced in both secondaries. The secondaries are connected in series opposition, so that when the core is at the null position the induced EMFs are equal and the resultant output voltage is zero. When the core is displaced in either direction from the null position, the induced EMF of one secondary increases and that of the other decreases, giving an output voltage proportional to the displacement. The phase of the output tells the direction of movement (positive or negative).
-
+When the primary is excited by an AC supply, EMFs are induced in both secondaries. The secondaries are connected in series opposition, so that when the core is at the null position the induced EMFs are equal and the resultant output voltage is zero. When the core is displaced in either direction from the null position, the induced EMF of one secondary increases and that of the other decreases, giving an output voltage proportional to the displacement. The phase of the output tells the direc/tion of movement (positive or negative).
+/
 In practice, a small residual voltage is observed at the null position due to capacitive coupling between the primary and secondary windings. The output-versus-displacement characteristic is linear only over a limited range of displacement.
 
 ## PROCEDURE (VIRTUAL LAB)
@@ -47,7 +47,9 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="608" height="428" alt="WhatsApp Image 2026-12-03 at 6 20 51 PM" src="https://github.com/user-attachments/assets/65023c23-2fd4-424d-9cd8-37a9a170317f" />
+<img width="583" height="475" alt="WhatsApp Image 2026-12-03 at 9 59 43 PM" src="https://github.com/user-attachments/assets/e40b92b7-8fa0-461d-8b3d-20b488696a5c" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -71,35 +73,36 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
+
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |1 |+3.79mV|
+| 2 |2 |+7.56mV|
+| 3 |3 |+11.26mV|
+| 4 |4 |+14.88mV|
+| 5 |5 |+18.39mV|
+| 6 |6 |+21.76mV|
+| 7 |7 |+24.95mV|
+| 8 |8 |+27.95mV|
+| 9 |9 |+30.71mV|
+| 10 |10 |+33.22mV|
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |1 |-3.79mV|
+| 2 |2 |-7.56mV|
+| 3 |3 |-11.26mV|
+| 4 |4 |-14.88mV|
+| 5 |5 |-18.39mV|
+| 6 |6 |-21.76mV|
+| 7 |7 |-24.95mV|
+| 8 |8 |-27.95mV|
+| 9 |9 |-30.71mV|
+| 10 |10 |-33.22mV|
 
 ## FORMULA
 
